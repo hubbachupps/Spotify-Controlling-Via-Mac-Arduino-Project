@@ -75,7 +75,7 @@ while arduino.is_open:
         arduino.write("STATUS:PLAYING\n".encode())
         lastStatus = "playing"
 
-    elif status in ["paused", "stopped"] and lastStatus != status:
+    elif (status == "paused" or status == "stopped") and lastStatus != status:
         arduino.write("STATUS:PAUSED\n".encode())
         lastStatus = status
 
