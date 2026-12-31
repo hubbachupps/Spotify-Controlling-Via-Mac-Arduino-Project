@@ -73,7 +73,6 @@ void loop() {
 
     // Checks if the song has been resumed
     else if (message == "STATUS:PLAYING") {
-
       display.fillRect(0, 38, 128, 9, SSD1306_BLACK);
       display.setTextColor(SSD1306_WHITE);
       display.setTextSize(1);
